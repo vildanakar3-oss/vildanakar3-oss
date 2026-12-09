@@ -23,4 +23,6 @@ Kastamonu Üniversitesi **Bilgisayar Mühendisliği** 2. sınıf öğrencisiyim.
 ---
 
 ### 📫 Bana Ulaşın
-- 💼 **LinkedIn:** [linkedin.com/in/kullanici-adin](https://www.linkedin.com) *(Buraya kendi LinkedIn linkini yapıştır)*
+- 💼 **LinkedIn:** www.linkedin.com/in/
+vildan-akar-03281a28b
+
